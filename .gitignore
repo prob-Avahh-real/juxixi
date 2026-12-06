@@ -70,9 +70,3 @@ credentials.json
 # OS & logs
 *.log
 Thumbs.db
-
-
-# Build, cache & secret exclusions
-.npm-cache/
-.build/
-.venv/
